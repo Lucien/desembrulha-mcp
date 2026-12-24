@@ -1,0 +1,15 @@
+{
+  "name": "desembrulha-mcp",
+  "version": "1.0.0",
+  "description": "Desembrulha digital gift cards for MCP agents",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "bin": { "desembrulha-mcp": "stdio.mjs" },
+  "scripts": {
+    "start": "node stdio.mjs",
+    "test": "node --test",
+    "openapi": "node codegen.mjs"
+  }
+}
