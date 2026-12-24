@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Lucien/desembrulha-mcp",
+  "title": "Desembrulha",
+  "description": "Preview and create digital gift vouchers in Brazilian Portuguese, with optional Pix checkout.",
+  "repository": {
+    "url": "https://github.com/Lucien/desembrulha-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://desembrulha.com/developers?lang=en",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://desembrulha.com/api/mcp"
+    }
+  ]
+}
