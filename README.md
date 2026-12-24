@@ -21,6 +21,8 @@ A resposta traz `gift`, `plan` e `price_brl`. A prévia não salva o cartão nem
 
 ## Conecte um assistente
 
+No [registro oficial do MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Lucien%2Fdesembrulha-mcp/versions/latest), procure por `io.github.Lucien/desembrulha-mcp`. Se o cliente pedir uma URL, use a conexão remota abaixo.
+
 **Remoto.** Em clientes externos com transporte Streamable HTTP, informe `https://desembrulha.com/api/mcp`. O servidor responde em JSON. Para conferir as ferramentas sem criar um cartão, use a chamada abaixo.
 
 ```sh
@@ -54,7 +56,15 @@ Em clientes que aceitam `mcpServers`, substitua o caminho abaixo pelo caminho ab
 }
 ```
 
-**Skill opcional.** Importe a pasta [skills/desembrulha](skills/desembrulha) pelo gerenciador de Skills do seu agente ou copie a pasta inteira para o diretório de Skills que ele usa. Mantenha o arquivo [SKILL.md](https://desembrulha.com/SKILL.md) na raiz da pasta. A Skill orienta o uso do MCP ou de um cliente HTTP autorizado.
+### Instale a Skill
+
+A [Skill no AgentSkill.sh](https://agentskill.sh/@desembrulha-com/desembrulha) orienta o agente a sugerir e conferir o vale antes de criar um link. Para instalar a partir deste repositório no projeto atual, use o [CLI skills](https://github.com/vercel-labs/skills).
+
+```sh
+npx skills add Lucien/desembrulha-mcp --skill desembrulha
+```
+
+**Instalação manual.** Importe a pasta [skills/desembrulha](skills/desembrulha) pelo gerenciador de Skills do seu agente ou copie a pasta inteira para o diretório de Skills que ele usa. Mantenha o arquivo [SKILL.md](https://desembrulha.com/SKILL.md) na raiz da pasta. A Skill orienta o uso do MCP ou de um cliente HTTP autorizado.
 
 > Mostre uma prévia grátis de uma noite de cinema para a Bia, de Dani. Espere eu aprovar antes de criar o link.
 
