@@ -21,6 +21,8 @@ The response includes `gift`, `plan` and `price_brl`. A preview neither stores a
 
 ## Connect an assistant
 
+Look up `io.github.Lucien/desembrulha-mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Lucien%2Fdesembrulha-mcp/versions/latest). If your client asks for a URL, use the remote connection below.
+
 **Remote.** Set the Streamable HTTP endpoint in your external MCP client to `https://desembrulha.com/api/mcp`. The server returns JSON. Use this request to inspect the tools without creating a card.
 
 ```sh
@@ -54,7 +56,15 @@ For clients supporting `mcpServers`, replace the sample path with the absolute p
 }
 ```
 
-**Optional Skill.** Import [skills/desembrulha](skills/desembrulha) through your agent's skill manager or copy that folder into its skills directory. Keep [SKILL.md](https://desembrulha.com/SKILL.md) at the root of the folder. The Skill guides an agent using MCP or an authorized HTTP client.
+### Install the Skill
+
+The [Skill on AgentSkill.sh](https://agentskill.sh/@desembrulha-com/desembrulha) guides the agent through gift suggestions and previews before it creates a link. To install it from this repository in your current project, run the [skills CLI](https://github.com/vercel-labs/skills).
+
+```sh
+npx skills add Lucien/desembrulha-mcp --skill desembrulha
+```
+
+**Manual installation.** Import [skills/desembrulha](skills/desembrulha) through your agent's skill manager or copy that folder into its skills directory. Keep [SKILL.md](https://desembrulha.com/SKILL.md) at the root of the folder. The Skill guides an agent using MCP or an authorized HTTP client.
 
 > Preview a free movie night for Bia from Dani. Wait for my approval before creating a link.
 
